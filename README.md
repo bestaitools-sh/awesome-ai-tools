@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://bestaitools.sh"><img src="badges/listed-light.svg" alt="bestaitools.sh" width="232" height="44"></a>
+  <a href="https://bestaitools.sh"><img src="badges/listed-light.svg" alt="bestaitools.sh" width="151" height="38"></a>
 </p>
 
 <h1 align="center">Awesome AI Tools</h1>
@@ -126,9 +126,9 @@ This list currently includes **35 AI tools** across **9 categories**, mirroring 
 The **Listed on bestaitools.sh** badge is optional. Adding it to your README, docs, or website lets us confirm you maintain the tool, and listings with the badge are prioritised for **Verified status** and **fast-track review**.
 
 <p align="center">
-  <a href="https://bestaitools.sh"><img src="badges/listed-light.svg" alt="Listed on bestaitools.sh" width="232" height="44"></a>
+  <a href="https://bestaitools.sh"><img src="badges/listed-light.svg" alt="Listed on bestaitools.sh" width="151" height="38"></a>
   &nbsp;&nbsp;
-  <a href="https://bestaitools.sh"><img src="badges/listed-dark.svg" alt="Listed on bestaitools.sh (dark)" width="232" height="44"></a>
+  <a href="https://bestaitools.sh"><img src="badges/listed-dark.svg" alt="Listed on bestaitools.sh (dark)" width="151" height="38"></a>
 </p>
 
 **Markdown** (use the dark variant automatically on GitHub's dark theme):
@@ -137,7 +137,7 @@ The **Listed on bestaitools.sh** badge is optional. Adding it to your README, do
 <a href="https://bestaitools.sh">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bestaitools-sh/awesome-ai-tools/main/badges/listed-dark.svg">
-    <img alt="Listed on bestaitools.sh" src="https://raw.githubusercontent.com/bestaitools-sh/awesome-ai-tools/main/badges/listed-light.svg" width="232" height="44">
+    <img alt="Listed on bestaitools.sh" src="https://raw.githubusercontent.com/bestaitools-sh/awesome-ai-tools/main/badges/listed-light.svg" width="151" height="38">
   </picture>
 </a>
 ```
@@ -146,7 +146,7 @@ The **Listed on bestaitools.sh** badge is optional. Adding it to your README, do
 
 ```html
 <a href="https://bestaitools.sh">
-  <img src="https://raw.githubusercontent.com/bestaitools-sh/awesome-ai-tools/main/badges/listed-light.svg" alt="Listed on bestaitools.sh" width="232" height="44">
+  <img src="https://raw.githubusercontent.com/bestaitools-sh/awesome-ai-tools/main/badges/listed-light.svg" alt="Listed on bestaitools.sh" width="151" height="38">
 </a>
 ```
 

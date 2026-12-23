@@ -31,16 +31,16 @@ Prefer not to open a PR? Use the [submission form](https://github.com/bestaitool
 The **Listed on bestaitools.sh** badge is optional. If you maintain a listed tool and add the badge to your README, docs, or website, we can confirm ownership, and your listing is prioritised for **Verified status** and **fast-track review**.
 
 <p>
-  <img src="badges/listed-light.svg" alt="Listed on bestaitools.sh" width="232" height="44">
+  <img src="badges/listed-light.svg" alt="Listed on bestaitools.sh" width="151" height="38">
   &nbsp;&nbsp;
-  <img src="badges/listed-dark.svg" alt="Listed on bestaitools.sh (dark)" width="232" height="44">
+  <img src="badges/listed-dark.svg" alt="Listed on bestaitools.sh (dark)" width="151" height="38">
 </p>
 
 ```md
 <a href="https://bestaitools.sh">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bestaitools-sh/awesome-ai-tools/main/badges/listed-dark.svg">
-    <img alt="Listed on bestaitools.sh" src="https://raw.githubusercontent.com/bestaitools-sh/awesome-ai-tools/main/badges/listed-light.svg" width="232" height="44">
+    <img alt="Listed on bestaitools.sh" src="https://raw.githubusercontent.com/bestaitools-sh/awesome-ai-tools/main/badges/listed-light.svg" width="151" height="38">
   </picture>
 </a>
 ```
