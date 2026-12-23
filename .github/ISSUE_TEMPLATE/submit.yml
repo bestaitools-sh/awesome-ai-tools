@@ -1,0 +1,67 @@
+name: Submit an AI tool
+description: Suggest an AI tool to add to the bestaitools.sh awesome list.
+title: "[Submit]: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing to the **bestaitools.sh** awesome list. Please fill in every required field. See CONTRIBUTING.md for the quality bar.
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+      placeholder: "e.g. the official AI tool name"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Website URL
+      description: Link to the tool's official website.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Video
+        - Marketing
+        - Coding
+        - SEO
+        - Writing
+        - Design
+        - Audio
+        - Productivity
+        - Agents
+        - Other (suggest a new category)
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-line description
+      description: One factual sentence describing what it does. No marketing superlatives.
+    validations:
+      required: true
+  - type: input
+    id: badge_url
+    attributes:
+      label: Badge URL (optional)
+      description: If you added the optional "Listed on bestaitools.sh" badge, link the page where it appears so we can prioritise Verified status and fast-track review.
+      placeholder: https://github.com/your-org/your-repo#readme
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The URL is live and publicly accessible.
+          required: true
+        - label: I am the maintainer, or I am suggesting this AI tool as a community member.
+          required: true
+        - label: This AI tool is not already on the list.
+          required: true

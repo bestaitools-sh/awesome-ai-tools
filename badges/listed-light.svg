@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="44" viewBox="0 0 232 44" role="img" aria-label="Listed on bestaitools.sh">
+  <title>Listed on bestaitools.sh</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#F7EEE5"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="1" y="1" width="230" height="40" rx="11"/></clipPath>
+    <filter id="sh" x="-5%" y="-10%" width="110%" height="130%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#7A4A2A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect x="1" y="1.5" width="230" height="40" rx="11" fill="url(#bg)" filter="url(#sh)"/>
+  <g clip-path="url(#card)">
+    <rect x="1" y="1" width="230" height="20.0" fill="url(#gloss)"/>
+    <rect x="1" y="1" width="3" height="40" fill="#D95338" opacity="0.9"/>
+  </g>
+  <rect x="1" y="1" width="230" height="40" rx="11" fill="none" stroke="#EADBC9" stroke-width="1"/>
+  <g transform="translate(11 7) scale(0.4375)">
+    <rect width="64" height="64" rx="16" fill="#D95338"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M30 12C30.8 23.4 36.6 29.2 48 30C36.6 30.8 30.8 36.6 30 48C29.2 36.6 23.4 30.8 12 30C23.4 29.2 29.2 23.4 30 12Z" fill="#FFFDF9"/>
+  <circle cx="48" cy="16" r="5" fill="#F5B349"/>
+  </g>
+  <line x1="47" y1="11" x2="47" y2="31" stroke="#E8E1D5" stroke-width="1"/>
+  <text x="56" y="17.5" font-family="Bricolage Grotesque, DM Sans, Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="7.6" font-weight="700" letter-spacing="1.25" fill="#BF432A">LISTED ON</text>
+  <text x="56" y="32" font-family="Bricolage Grotesque, DM Sans, Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="-0.2" fill="#181615">bestaitools.sh</text>
+  <g transform="translate(205 13.5)">
+    <circle cx="7" cy="7" r="7" fill="#D95338"/>
+    <path d="M3.8 7.2L6.1 9.4L10.3 4.9" fill="none" stroke="#FFFDF9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
