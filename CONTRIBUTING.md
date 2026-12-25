@@ -2,6 +2,10 @@
 
 Thanks for helping keep this list useful. This repository is the community-maintained awesome list for [bestaitools.sh](https://bestaitools.sh).
 
+## Scope
+
+Only actual standalone AI tools and products are listed. AI tool directories, launch boards, and competing lists are declined.
+
 ## Quality bar
 
 - The tool is a live, production-ready AI product with a public website.
@@ -9,6 +13,22 @@ Thanks for helping keep this list useful. This repository is the community-maint
 - The tool offers a genuine AI capability, not a thin wrapper page or parked domain.
 - One entry per tool; no duplicates, affiliate links, URL shorteners, or tracking parameters.
 - Descriptions are one factual sentence in plain English.
+
+**Submissions are reviewed by a maintainer, and listing is not guaranteed.**
+
+## Review paths
+
+There are two review paths.
+
+| Path | Who it is for | Review |
+| --- | --- | --- |
+| **Standard community review** | Well-established public AI products with broad adoption, such as products from established companies or widely used tools | Free, reviewed in the normal queue |
+| **Verified badge path** | Newer or early-stage AI tools | Fast-track review, inclusion, and Verified status on bestaitools.sh |
+
+- **Standard community review** is for well-established public AI products with broad adoption, such as products from established companies or widely used tools. No badge is needed for this path.
+- **Verified badge path (for newer and early-stage submissions):** Newer or early-stage AI tools get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on bestaitools.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the pull request or issue.
+
+The badge can go on any public page of your official website or docs domain.
 
 ## Add a tool by pull request
 
@@ -19,16 +39,17 @@ Thanks for helping keep this list useful. This repository is the community-maint
    - [Name](https://example.com) - One factual sentence describing what it does.
    ```
 
+   Do not add a `bestaitools.sh` listing page link to a new entry. Listing pages can return 404 until the listing is published on bestaitools.sh, so maintainers add that link.
 3. Categories currently used: Video, Marketing, Coding, SEO, Writing, Design, Audio, Productivity, Agents.
-4. Open a pull request using the PR template and complete the checklist.
+4. Open a pull request using the PR template and complete the checklist, including the official website or docs URL and, for the Verified badge path, the live badge page URL.
 
 ## Add a tool by issue
 
 Prefer not to open a PR? Use the [submission form](https://github.com/bestaitools-sh/awesome-ai-tools/issues/new?template=submit.yml) with the name, URL, category, and a one-line description. You can also submit directly on [bestaitools.sh](https://bestaitools.sh/submit).
 
-## Verified status and fast-track review
+## Verified badge
 
-The standard free submission path stays open and does not require a badge. **Fast-track review and Verified status** require placing the monochrome **Listed on bestaitools.sh** badge on the project's official website or documentation page, such as the homepage footer or docs page. A GitHub README alone does not qualify for fast-track review or Verified status.
+Place the monochrome **Listed on bestaitools.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer. A GitHub README alone does not qualify for fast-track review or Verified status.
 
 <p>
   <img src="badges/listed-light.svg" alt="BestAITools" width="151" height="38">
@@ -45,12 +66,18 @@ The standard free submission path stays open and does not require a badge. **Fas
 </a>
 ```
 
-After adding the badge to your official website or docs page, mention that page in your pull request or issue (or in the **Badge URL** field of the submission form).
+Keep the badge linked to `https://bestaitools.sh`. After adding the badge, include the live URL of the page that hosts it in your pull request or issue (or in the **Badge URL** field of the submission form).
+
+## Automated checks
+
+Maintainers run a read-only check (`scripts/validate_pr.py`). It confirms that new `README.md` entries follow the list format, that no new bestaitools.sh listing page links are added, that badge snippets keep linking to `https://bestaitools.sh`, and that no banned words are introduced.
 
 ## Review process
 
-- Maintainers check that links work, the tool fits a category, and the description is accurate.
+- Maintainers check that links work, the tool is in scope, it fits a category, and the description is accurate.
+- Submissions that are out of scope, such as directories or products that are not actual tools, are declined publicly with a short explanation and closed.
 - Entries with spam, dead links, or misleading descriptions are closed with a short explanation.
+- Verified listings are expected to keep the badge live on the submitted page.
 - Suggest corrections to existing entries the same way, by pull request or issue.
 
 ## Code of conduct

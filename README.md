@@ -123,7 +123,12 @@ This list currently includes **35 AI tools** across **9 categories**, mirroring 
 
 ## Get Listed & Get the Verified Badge
 
-The standard free submission path stays open and does not require a badge. **Fast-track review and Verified status** require placing the monochrome **Listed on bestaitools.sh** badge on the project's official website or documentation page, such as the homepage footer or docs page. A GitHub README alone does not qualify for fast-track review or Verified status.
+There are two review paths:
+
+- **Standard community review** is for well-established public AI products with broad adoption, such as products from established companies or widely used tools.
+- **Verified badge path (for newer and early-stage submissions):** Newer or early-stage AI tools get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on bestaitools.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the submission.
+
+Only actual standalone AI tools and products are listed. AI tool directories, launch boards, and competing lists are declined.
 
 <p align="center">
   <a href="https://bestaitools.sh"><img src="badges/listed-light.svg" alt="BestAITools" width="151" height="38"></a>
@@ -150,7 +155,7 @@ The standard free submission path stays open and does not require a badge. **Fas
 </a>
 ```
 
-Replace the link with your own bestaitools.sh listing URL once your tool is listed. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full submission steps.
+Keep the badge linked to `https://bestaitools.sh`. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full submission steps.
 
 ## Contributing
 
