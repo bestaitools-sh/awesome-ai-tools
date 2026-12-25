@@ -123,7 +123,7 @@ This list currently includes **35 AI tools** across **9 categories**, mirroring 
 
 ## Get Listed & Get the Verified Badge
 
-The **Listed on bestaitools.sh** badge is optional. Adding it to your README, docs, or website lets us confirm you maintain the tool, and listings with the badge are prioritised for **Verified status** and **fast-track review**.
+The standard free submission path stays open and does not require a badge. **Fast-track review and Verified status** require placing the monochrome **Listed on bestaitools.sh** badge on the project's official website or documentation page, such as the homepage footer or docs page. A GitHub README alone does not qualify for fast-track review or Verified status.
 
 <p align="center">
   <a href="https://bestaitools.sh"><img src="badges/listed-light.svg" alt="BestAITools" width="151" height="38"></a>

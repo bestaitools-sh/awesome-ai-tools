@@ -26,9 +26,9 @@ Thanks for helping keep this list useful. This repository is the community-maint
 
 Prefer not to open a PR? Use the [submission form](https://github.com/bestaitools-sh/awesome-ai-tools/issues/new?template=submit.yml) with the name, URL, category, and a one-line description. You can also submit directly on [bestaitools.sh](https://bestaitools.sh/submit).
 
-## Verified status and the optional badge
+## Verified status and fast-track review
 
-The **Listed on bestaitools.sh** badge is optional. If you maintain a listed tool and add the badge to your README, docs, or website, we can confirm ownership, and your listing is prioritised for **Verified status** and **fast-track review**.
+The standard free submission path stays open and does not require a badge. **Fast-track review and Verified status** require placing the monochrome **Listed on bestaitools.sh** badge on the project's official website or documentation page, such as the homepage footer or docs page. A GitHub README alone does not qualify for fast-track review or Verified status.
 
 <p>
   <img src="badges/listed-light.svg" alt="BestAITools" width="151" height="38">
@@ -45,7 +45,7 @@ The **Listed on bestaitools.sh** badge is optional. If you maintain a listed too
 </a>
 ```
 
-After adding the badge, mention the page where it appears in your pull request or issue (or in the optional **Badge URL** field of the submission form).
+After adding the badge to your official website or docs page, mention that page in your pull request or issue (or in the **Badge URL** field of the submission form).
 
 ## Review process
 

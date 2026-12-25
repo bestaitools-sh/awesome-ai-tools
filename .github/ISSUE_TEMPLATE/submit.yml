@@ -49,9 +49,9 @@ body:
   - type: input
     id: badge_url
     attributes:
-      label: Badge URL (optional)
-      description: If you added the optional "Listed on bestaitools.sh" badge, link the page where it appears so we can prioritise Verified status and fast-track review.
-      placeholder: https://github.com/your-org/your-repo#readme
+      label: Badge URL (for fast-track review and Verified status)
+      description: Fast-track review and Verified status require the "Listed on bestaitools.sh" badge on the project's official website or documentation page, such as the homepage footer or docs page. A GitHub README alone does not qualify. Leave blank for the standard free submission path.
+      placeholder: https://example.com or https://example.com/docs
     validations:
       required: false
   - type: checkboxes
