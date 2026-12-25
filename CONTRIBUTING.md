@@ -2,6 +2,10 @@
 
 Thanks for helping keep this list useful. This repository is the community-maintained awesome list for [bestaitools.sh](https://bestaitools.sh).
 
+**Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before opening your PR to get listed for free (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the PR description so we can verify it and merge right away.
+
+Standard community review stays open as a secondary path: well-established public AI products with broad adoption, such as products from established companies or widely used tools, can still submit without a badge.
+
 ## Scope
 
 Only actual standalone AI tools and products are listed. AI tool directories, launch boards, and competing lists are declined.
@@ -18,15 +22,15 @@ Only actual standalone AI tools and products are listed. AI tool directories, la
 
 ## Review paths
 
-There are two review paths.
+There are two review paths. Verified Fast-Track comes first.
 
 | Path | Who it is for | Review |
 | --- | --- | --- |
-| **Standard community review** | Well-established public AI products with broad adoption, such as products from established companies or widely used tools | Free, reviewed in the normal queue |
-| **Verified badge path** | Newer or early-stage AI tools | Fast-track review, inclusion, and Verified status on bestaitools.sh |
+| **Verified Fast-Track** (free, with badge) | Any submission, including newer and early-stage tools | Fast-track review, inclusion, and Verified status on bestaitools.sh |
+| **Standard community review** (secondary) | Well-established public AI products with broad adoption, such as products from established companies or widely used tools | Free, reviewed in the normal queue |
 
-- **Standard community review** is for well-established public AI products with broad adoption, such as products from established companies or widely used tools. No badge is needed for this path.
-- **Verified badge path (for newer and early-stage submissions):** Newer or early-stage AI tools get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on bestaitools.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the pull request or issue.
+- **Verified Fast-Track (free, with badge):** Newer or early-stage AI tools get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on bestaitools.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the pull request or issue.
+- **Standard community review (secondary)** is for well-established public AI products with broad adoption, such as products from established companies or widely used tools. No badge is needed for this path.
 
 The badge can go on any public page of your official website or docs domain.
 
@@ -48,6 +52,8 @@ The badge can go on any public page of your official website or docs domain.
 Prefer not to open a PR? Use the [submission form](https://github.com/bestaitools-sh/awesome-ai-tools/issues/new?template=submit.yml) with the name, URL, category, and a one-line description. You can also submit directly on [bestaitools.sh](https://bestaitools.sh/submit).
 
 ## Verified badge
+
+Add the badge before opening your PR to get listed for free (Verified Fast-Track). Preview:
 
 Place the monochrome **Listed on bestaitools.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer. A GitHub README alone does not qualify for fast-track review or Verified status.
 

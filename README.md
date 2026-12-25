@@ -123,10 +123,14 @@ This list currently includes **35 AI tools** across **9 categories**, mirroring 
 
 ## Get Listed & Get the Verified Badge
 
+**Add our badge to any public page on your official website or docs domain (for example a docs page, an /mcp or integrations page, a partners or about page, or the footer; a GitHub README alone does not qualify) before opening your PR to get listed for free (Verified Fast-Track).** Make sure the badge is live before you submit, and include the live page URL in the PR description so we can verify it and merge right away.
+
+Standard community review stays open as a secondary path: well-established public AI products with broad adoption, such as products from established companies or widely used tools, can still submit without a badge.
+
 There are two review paths:
 
-- **Standard community review** is for well-established public AI products with broad adoption, such as products from established companies or widely used tools.
-- **Verified badge path (for newer and early-stage submissions):** Newer or early-stage AI tools get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on bestaitools.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the submission.
+- **Verified Fast-Track** (free, with badge) is open to every submission and is the path for newer and early-stage submissions. Newer or early-stage AI tools get fast-track review, inclusion, and Verified status by placing the monochrome **Listed on bestaitools.sh** badge on any public page on your project's official website or docs domain, for example a docs page, an /mcp or integrations page, a partners or about page, or the footer (not a GitHub README), and including the live URL of that page in the submission.
+- **Standard community review** (secondary) is for well-established public AI products with broad adoption, such as products from established companies or widely used tools, which can submit without a badge.
 
 Only actual standalone AI tools and products are listed. AI tool directories, launch boards, and competing lists are declined.
 
