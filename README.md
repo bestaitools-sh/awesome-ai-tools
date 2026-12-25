@@ -23,7 +23,7 @@
 - [Marketing](#marketing) (4)
 - [Coding](#coding) (5)
 - [SEO](#seo) (4)
-- [Writing](#writing) (4)
+- [Writing](#writing) (5)
 - [Design](#design) (4)
 - [Audio](#audio) (3)
 - [Productivity](#productivity) (3)
@@ -32,7 +32,7 @@
 - [Get Listed & Get the Verified Badge](#get-listed--get-the-verified-badge)
 - [Contributing](#contributing)
 
-This list currently includes **35 AI tools** across **9 categories**, mirroring the directory on [bestaitools.sh](https://bestaitools.sh). Each entry links to the tool's official website, with a link to its full listing on bestaitools.sh.
+This list currently includes **36 AI tools** across **9 categories**, mirroring the directory on [bestaitools.sh](https://bestaitools.sh). Each entry links to the tool's official website, with a link to its full listing on bestaitools.sh.
 
 ## Video
 
@@ -79,6 +79,7 @@ This list currently includes **35 AI tools** across **9 categories**, mirroring 
 - [Grammarly](https://www.grammarly.com) - Always-on writing clarity, tone, and grammar assistant across browsers and desktop apps. *(Freemium)* [bestaitools.sh listing](https://bestaitools.sh/tools/grammarly)
 - [Notion AI](https://www.notion.com/product/ai) - Workspace-native AI Q&A, doc drafting, and database autofill inside Notion. *(Paid)* [bestaitools.sh listing](https://bestaitools.sh/tools/notion-ai)
 - [Perplexity](https://www.perplexity.ai) - Citation-first AI answer engine for fast web research and synthesis. *(Freemium)* [bestaitools.sh listing](https://bestaitools.sh/tools/perplexity)
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat with no sign-up, free S1 Mini, S1, S1 Pro, S2, Coder and S3 models, premium S4/S4.1, and an API with tools and reasoning from Seb AI Inc. *(Freemium)*
 
 ## Design
 
