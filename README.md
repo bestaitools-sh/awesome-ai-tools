@@ -6,7 +6,8 @@
 
 <p align="center">
   A curated list of practical AI tools for builders, marketers, and modern teams,<br>
-  maintained alongside <a href="https://bestaitools.sh"><strong>bestaitools.sh</strong></a>.
+  maintained alongside <a href="https://bestaitools.sh"><strong>bestaitools.sh</strong></a>.<br>
+  From AI coding platforms and agents like Grok Bot, Cursor, Claude Code, Codex, Muse, and T3 Code to video, design, audio, and marketing tools, find the right AI product for the job.
 </p>
 
 <p align="center">
