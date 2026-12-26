@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://bestaitools.sh"><img src="badges/listed-light.svg" alt="BestAITools" width="151" height="38"></a>
+  <a href="https://bestaitools.sh"><img src="assets/logo.svg" alt="BestAITools.sh logo" width="80" height="80"></a>
 </p>
 
 <h1 align="center">Awesome AI Tools</h1>
