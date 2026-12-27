@@ -40,7 +40,7 @@ This list currently includes **36 AI tools** across **9 categories**, mirroring 
 [Best AI tools for Video on bestaitools.sh](https://bestaitools.sh/for-video)
 
 - [HeyGen](https://www.heygen.com) - AI spokesperson avatars and multilingual video translation with lip-sync. *(Freemium)* [bestaitools.sh listing](https://bestaitools.sh/tools/heygen)
-- [LobbyClip](https://www.lobbyclip.com) - Turns two portrait photos into short Hotel Lobby-style duo videos of friends, couples, or pets. *(Paid)*
+- [LobbyClip](https://www.lobbyclip.com) - Turns two portrait photos into short Hotel Lobby-style duo videos of friends, couples, or pets. *(Paid)* [bestaitools.sh listing](https://bestaitools.sh/tools/lobbyclip)
 - [MakeAIVideo](https://makeaivideo.ai) - Turn scripts and prompts into publish-ready AI videos for social channels and marketing. *(Freemium)* [bestaitools.sh listing](https://bestaitools.sh/tools/makeaivideo)
 - [Runway](https://runwayml.com) - Generative video models and browser-based creative studio for filmmakers and studios. *(Freemium)* [bestaitools.sh listing](https://bestaitools.sh/tools/runway)
 - [Synthesia](https://www.synthesia.io) - Enterprise AI video communications platform for training, onboarding, and help centers. *(Freemium)* [bestaitools.sh listing](https://bestaitools.sh/tools/synthesia)
