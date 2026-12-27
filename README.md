@@ -138,7 +138,7 @@ Only actual standalone AI tools and products are listed. AI tool directories, la
 
 Every new submission also has to meet [these rules](CONTRIBUTING.md#rules-for-new-submissions), such as a real website on its own domain and a named person or company behind it.
 
-Approved listings also get their own page on our website, with a direct, dofollow link to your website or project page.
+Approved listings also get their own page on our website, linking to your website or project page.
 
 <p align="center">
   <a href="https://bestaitools.sh"><img src="badges/listed-light.svg" alt="BestAITools" width="151" height="38"></a>
@@ -169,7 +169,9 @@ Keep the badge linked to `https://bestaitools.sh`. See [CONTRIBUTING.md](CONTRIB
 
 ## Contributing
 
-Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), then open a pull request or use the [submission form](https://github.com/bestaitools-sh/awesome-ai-tools/issues/new?template=submit.yml).
+Contributions are welcome, and a pull request is the preferred way to submit. Read [CONTRIBUTING.md](CONTRIBUTING.md#add-a-tool-by-pull-request), then [open a pull request](https://github.com/bestaitools-sh/awesome-ai-tools/compare).
+
+Prefer not to open a PR? Use the [submission form](https://github.com/bestaitools-sh/awesome-ai-tools/issues/new?template=submit.yml) instead.
 
 ## License
 
